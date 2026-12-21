@@ -1,0 +1,17 @@
+# Dossiers lourds générés par Vivado
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.ioplanning/
+*.hbs/
+.Xil/
+
+# Fichiers logs et temporaires Vivado
+*.jou
+*.log
+*.str
+*.zip
+vivado*.backup.*
