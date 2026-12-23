@@ -27,7 +27,7 @@ The goal of this project is to build a complete bare-metal computer system capab
 | **Data Memory** | `dmem.v` | Combinational read / synchronous write RAM (`LW`, `SW`) | Verified |
 | **Immediate Generator** | `imm_gen.v` | Sign-extension unit supporting all 5 RV32I immediate formats (`I`, `S`, `B`, `U`, `J`) | Verified |
 | **Control Unit** | `control.v` | Main decoder & ALU decoder generating all datapath control signals | Verified |
-| **Top-Level CPU** | `top.v` | Datapath integration, branching logic, and multiplexers | In Progress |
+| **Top-Level CPU** | `top.v` | Datapath integration, branching logic, and multiplexers | To Be Verified |
 
 ---
 
