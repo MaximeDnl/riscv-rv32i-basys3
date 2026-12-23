@@ -55,6 +55,12 @@ The goal of this project is to build a complete bare-metal computer system capab
 
 ---
 
+### Elaborated RTL Schematic
+
+![RV32I Single-Cycle Processor — Elaborated RTL Schematic](docs/rtl_schematic_readme.png)
+
+*Vivado elaborated RTL view of `top.v` (20 cells, 2 I/O ports `clk`/`rst`, 532 nets — pre-peripheral core).*
+
 ## Author
 
 **Maxime Daniel**  
